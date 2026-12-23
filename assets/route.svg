@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="235" viewBox="0 0 960 235">
+<title>Moshee-Ur Rahman · Software engineering and competitive programming · Dhaka</title>
+<defs>
+<linearGradient id="bg" x2="100%" y2="50%"><stop stop-color="#0b1326"/><stop offset="1" stop-color="#113349"/></linearGradient>
+<pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle r="1.1" cx="4" cy="4" fill="#9eeeee" opacity=".18"/></pattern>
+</defs>
+<rect width="960" height="235" rx="18" fill="url(#bg)"/>
+<rect x="490" width="460" height="235" fill="url(#grid)"/>
+<g font-family="Arial, sans-serif">
+<text x="40" y="54" fill="#61e6c4" font-size="15" letter-spacing="3" font-weight="bold">DHAKA  /  BANGLADESH</text>
+<text x="37" y="120" fill="#fcfcff" font-size="48" font-weight="bold" letter-spacing="-1.6">Moshee-Ur Rahman</text>
+<text x="40" y="166" fill="#d0deef" font-size="20">Software engineering intern  ·  Competitive programmer</text>
+</g>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M570 167L610 68L713 41L794 104L899 57L873 172L730 190L661 128L610 68M570 167L730 190L794 104L873 172M661 128L713 41" stroke="#49748d" stroke-width="2.5"/>
+<path d="M570 167L661 128L794 104L899 57" stroke="#56e8c1" stroke-width="5"/>
+<g stroke="#749ab1" stroke-width="3" fill="#12263b"><circle cx="610" cy="68" r="6"/><circle cx="713" cy="41" r="6"/><circle cx="873" cy="172" r="6"/><circle cx="730" cy="190" r="6"/></g>
+<g fill="#102538" stroke="#56e8c1" stroke-width="4"><circle cx="570" cy="167" r="10"/><circle cx="661" cy="128" r="7"/><circle cx="794" cy="104" r="7"/><circle cx="899" cy="57" r="10"/></g>
+<circle cx="899" cy="57" r="18" stroke="#56e8c1" opacity=".55"/>
+</g></svg>
